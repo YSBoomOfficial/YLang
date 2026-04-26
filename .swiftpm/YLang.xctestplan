@@ -1,0 +1,30 @@
+{
+  "configurations" : [
+    {
+      "id" : "F180054F-889C-4842-83B8-B1A479F44FCF",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:",
+      "identifier" : "YLang",
+      "name" : "YLang"
+    },
+    "testExecutionOrdering" : "random"
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:",
+        "identifier" : "YLangTests",
+        "name" : "YLangTests"
+      }
+    }
+  ],
+  "version" : 1
+}
